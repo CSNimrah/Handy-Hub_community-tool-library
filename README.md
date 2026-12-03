@@ -41,7 +41,8 @@ The project applies six fundamental design principles:
 <b>Screen 1: Home </b>
 <img width="1920" height="1652" alt="handyhubfinal local_(desktop pc)" src="https://github.com/user-attachments/assets/a0803814-45cc-4452-b548-fb4d39d5d2e7" />
 <img width="1145" height="600" alt="image" src="https://github.com/user-attachments/assets/deb48de4-32c6-4245-86a6-59f478f045e4" />
-<img width="1952" height="486" alt="handyhubfinal local_(desktop pc) (2)hghigi" src="https://github.com/user-attachments/assets/7b426b76-dbc4-4b0a-a240-6fab6fe7319f" />
+<img width="1920" height="451" alt="handyhubfinal local_borrow_(desktop pc)ytyt" src="https://github.com/user-attachments/assets/716794cf-1cdb-4010-8254-2eb4f6c85d90" />
+
 
 <b>Screen 2: Tools </b>
 <img width="1920" height="2393" alt="handyhubfinal local_tools_(desktop pc)" src="https://github.com/user-attachments/assets/4876764f-002c-46b7-b900-69a143dd2ff8" />
