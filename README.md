@@ -39,6 +39,7 @@ The project applies six fundamental design principles:
 
 ## Screenshots
 
+<img width="1920" height="1480" alt="handyhubfinal local_borrow_(desktop pc)" src="https://github.com/user-attachments/assets/0a89c2df-054b-4f58-8ff5-782d05a2ef22" />
 
 ## Project Type
 
